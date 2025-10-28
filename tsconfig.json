@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/_layout.jsx", "app/index.jsx", "hooks/useApp.js", "constants/theme.js", "components/Input.jsx"  ]
 }
