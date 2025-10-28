@@ -1,9 +1,7 @@
-// context/AppContext.jsx
 import { useRouter } from 'expo-router';
 import React, { createContext, useState } from 'react';
 import { Alert } from 'react-native';
 
-// Seus dados iniciais
 const INITIAL_DATA = {
   usuario: {
     usuario_id: 1,
@@ -20,17 +18,14 @@ const INITIAL_DATA = {
   ],
 };
 
-// 1. Criar o Contexto (sem tipos)
 export const AppContext = createContext(undefined);
 
-// 2. Criar o Provedor
 export const AppProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [notes, setNotes] = useState(INITIAL_DATA.notas);
   const [folders, setFolders] = useState(INITIAL_DATA.pastas);
   const router = useRouter();
 
-  // (Antiga handleLogin)
   const handleLogin = (email, pass) => {
     if (email && pass) {
       setUser(INITIAL_DATA.usuario);
@@ -40,13 +35,11 @@ export const AppProvider = ({ children }) => {
     }
   };
 
-  // (Antiga handleLogout)
   const handleLogout = () => {
     setUser(null);
     router.replace('/(auth)/login');
   };
 
-  // (Antiga handleSignUp)
   const handleSignUp = (name, email, pass) => {
      if (name && email && pass) {
       const newUser = { 
@@ -61,14 +54,12 @@ export const AppProvider = ({ children }) => {
     }
   };
 
-  // (Antiga handleUpdateUser)
   const handleUpdateUser = (name, email) => {
     if(!user) return;
     setUser({ ...user, usuario_nome: name, usuario_email: email });
     Alert.alert("Sucesso", "Perfil atualizado!");
   };
 
-  // (Antiga handleSaveNote)
   const handleSaveNote = (title, content, noteId) => {
     if (!user) return;
     
@@ -89,7 +80,6 @@ export const AppProvider = ({ children }) => {
     router.back();
   };
 
-  // (Antiga handleCreateFolder)
   const handleCreateFolder = () => {
     if(!user) return;
     const folderName = `Nova Pasta ${folders.length + 1}`;

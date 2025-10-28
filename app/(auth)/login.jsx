@@ -52,7 +52,6 @@ export default function LoginScreen() {
 }
 
 const styles = StyleSheet.create({
-  // ... (estilos idênticos)
   safeArea: { flex: 1, backgroundColor: COLORS.bgPrimary },
   container: {
     flex: 1,

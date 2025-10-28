@@ -3,14 +3,14 @@ import { Feather } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import {
-    Alert,
-    FlatList, Modal, Pressable,
-    SafeAreaView,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View
+  Alert,
+  FlatList, Modal, Pressable,
+  SafeAreaView,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View
 } from 'react-native';
 import { COLORS } from '../../constants/theme';
 import { useApp } from '../../hooks/useApp';
@@ -21,7 +21,6 @@ export default function HomeScreen() {
   const [searchTerm, setSearchTerm] = useState('');
   const [isDropdownVisible, setDropdownVisible] = useState(false);
 
-  // Lógica de filtro (sem tipos)
   const term = searchTerm.toLowerCase();
   const filteredItems = (!term
     ? [...folders, ...notes]

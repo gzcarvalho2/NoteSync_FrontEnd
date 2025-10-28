@@ -1,4 +1,3 @@
-// constants/theme.js
 export const COLORS = {
   bgPrimary: '#1A1D21',
   bgSecondary: '#252A31',

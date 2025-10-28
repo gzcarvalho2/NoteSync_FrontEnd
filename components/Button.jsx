@@ -25,7 +25,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: 'bold',
   },
-  // ... (resto dos estilos é idêntico)
   primaryButton: {
     backgroundColor: COLORS.accentBlue,
   },

@@ -41,7 +41,6 @@ export default function SignUpScreen() {
   );
 }
 
-// Estilos (praticamente idênticos aos de login.tsx)
 const styles = StyleSheet.create({
   safeArea: { flex: 1, backgroundColor: COLORS.bgPrimary },
   container: { /* ... */ },
